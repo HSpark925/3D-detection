@@ -1,0 +1,24 @@
+path: /fs/scratch/PAS2119/year_5_data/final_2d_640
+train: images/train
+val: images/val
+
+nc: 18
+names:
+  0: person
+  1: car
+  2: bus
+  3: truck
+  4: stop sign
+  5: traffic light non green
+  6: traffic barrel
+  7: speed limit sign
+  8: turn only sign
+  9: do not enter sign
+  10: yield sign
+  11: traffic barricade
+  12: train barrier
+  13: rail crossing sign
+  14: do not turn sign
+  15: deer
+  16: traffic light green
+  17: traffic light none

@@ -1,4 +1,4 @@
-# 3D Detection — CARLA Mcity Digital Twin → LiDAR 3D Object Detection
+# BuckeyeAutoDrive Perception — CARLA Mcity Digital Twin → LiDAR 3D Object Detection
 
 End-to-end pipeline for LiDAR-based 3D object detection built around a CARLA
 simulation of the [Mcity](https://mcity.umich.edu/) test facility: synthetic
@@ -7,8 +7,8 @@ data, and used to train and evaluate PointPillars-based detectors with
 [OpenPCDet](https://github.com/open-mmlab/OpenPCDet), including a sim+real
 co-training setup.
 
-This repo holds the data-collection / simulation side and the
-detection-training side as two sub-projects:
+This repo holds the data-collection / simulation side, the
+detection-training side, and a 2D labeling toolkit as sub-projects:
 
 - **[`carla-mcity/`](carla-mcity/)** — CARLA scripts for spawning objects
   (traffic barrels) in the Mcity digital twin, collecting synchronized LiDAR
@@ -18,6 +18,9 @@ detection-training side as two sub-projects:
   workspace extended with a custom dataset pipeline, sim/real co-training
   dataset preparation, inference/visualization/export tooling, and a barrel
   auto-labeling pipeline for real LiDAR recordings.
+- **[`label_2d/`](label_2d/)** — CPU-only 2D labeling toolkit: dataset
+  assembly, review-bundle building, an offline review web tool, and
+  label/video rendering.
 
 ## Pipeline overview
 

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Local label/review working data (not code)
+autolabel_runs/
+runs/
+outputs/
+wandb/
+
+# Model weights
+weights/
+*.pt
+*.onnx
